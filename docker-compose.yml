@@ -1,0 +1,27 @@
+services:
+  cabintube-api:
+    build:
+      context: ./api
+    container_name: cabintube-api
+    restart: unless-stopped
+    ports:
+      - "${API_PORT:-8787}:8787"
+    environment:
+      PORT: "8787"
+      DATA_DIR: "/data"
+      PLAYLIST_ID: "${PLAYLIST_ID:-}"
+      AUTO_CACHE_COUNT: "${AUTO_CACHE_COUNT:-5}"
+      PLAYLIST_SYNC_MS: "${PLAYLIST_SYNC_MS:-60000}"
+      TZ: "${TZ:-Europe/Berlin}"
+    volumes:
+      - ./data:/data
+
+  cabintube-web:
+    build:
+      context: ./web
+    container_name: cabintube-web
+    restart: unless-stopped
+    depends_on:
+      - cabintube-api
+    ports:
+      - "${WEB_PORT:-6060}:80"

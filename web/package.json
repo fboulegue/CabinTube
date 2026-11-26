@@ -1,0 +1,22 @@
+{
+  "name": "cabintube-web",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "mp4box": "2.4.1",
+    "vite": "^7.0.0",
+    "typescript": "^5.9.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {},
+  "allowScripts": {
+    "esbuild": true
+  }
+}
