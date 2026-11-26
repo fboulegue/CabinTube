@@ -1,5 +1,6 @@
 # CabinTube
 
+[![Build](https://github.com/fboulegue/CabinTube/actions/workflows/build.yml/badge.svg)](https://github.com/fboulegue/CabinTube/actions/workflows/build.yml)
 [![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED.svg)](docker-compose.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Fastify%20%2B%20React-3178C6.svg)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
